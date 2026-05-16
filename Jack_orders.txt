@@ -1,0 +1,43 @@
+==================================================
+              COMPUTER RETAIL SYSTEM           
+==================================================
+Order ID   : 69f8f23b
+Username   : Jack
+Date       : 2025-03-09
+Payment Method: Touch 'n Go eWallet
+Discount Code: None
+Discount Applied: 0%
+--------------------------------------------------
+Item                 Qty        Total (RM)
+--------------------------------------------------
+Projector            2          800.00    
+--------------------------------------------------
+Subtotal    : RM 800.00
+Service Tax : RM 48.00
+Total       : RM 848.00
+==================================================
+
+
+==================================================
+              COMPUTER RETAIL SYSTEM           
+==================================================
+Order ID   : bf79cbee
+Username   : Jack
+Date       : 2025-04-30
+Payment Method: Touch 'n Go eWallet
+Discount Code: None
+Discount Applied: 0%
+--------------------------------------------------
+Item                 Qty        Total (RM)
+--------------------------------------------------
+Webcam               1          90.00     
+Headphones           2          300.00    
+Speaker              2          400.00    
+Controller           2          130.00    
+--------------------------------------------------
+Subtotal    : RM 920.00
+Service Tax : RM 55.20
+Total       : RM 975.20
+==================================================
+
+

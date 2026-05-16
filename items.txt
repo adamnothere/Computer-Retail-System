@@ -1,0 +1,24 @@
+P1001,Computer,2500.0,0,Computers,1 Month
+P1002,Keyboard,120.0,0,Accessories,6 Months
+P1003,Mouse,60.0,0,Accessories,6 Months
+P1004,Speaker,200.0,16,Accessories,1 Year
+P1005,Laptop,1800.0,1,Laptops,1 Year
+P1006,Monitor,300.0,8,Monitors,2 Years
+P1007,Headphones,150.0,10,Accessories,1 Year
+P1008,Webcam,90.0,8,Peripherals,6 Months
+P1009,Smartphone,1200.0,3,Accessories,2 Years
+P1010,Charger,35.0,19,Accessories,6 Months
+P1011,Tablet,600.0,1,Computers,1 Year
+P1012,Hard Drive,100.0,12,Storage,2 Years
+P1013,Printer,250.0,2,Peripherals,1 Year
+P1014,USB Cable,10.0,45,Accessories,6 Months
+P1015,Router,80.0,4,Networking,2 Years
+P1016,Projector,400.0,0,Peripherals,1 Year
+P1017,Graphics Card,500.0,5,Components,3 Years
+P1018,Power Bank,70.0,18,Accessories,1 Year
+P1019,Microphone,120.0,9,Accessories,1 Year
+P1020,Desk Lamp,45.0,25,Accessories,6 Months
+P1021,Smartwatch,250.0,9,Accessories,2 Years
+P1022,Controller,65.0,5,Gaming,1 Year
+P1023,Stylus Pen,40.0,24,Accessories,6 Months
+p1024,SSD Drive,150.0,11,Storage,3 Years

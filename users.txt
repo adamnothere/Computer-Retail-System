@@ -1,0 +1,13 @@
+StoreAssistant|assist|assist123|assist@gmail.com
+Manager|manager|manager123|manager@gmail.com
+Customer|Alice|Alice1234|alice@gmail.com
+Customer|Brian|Brian2345|brian@hotmail.com
+Customer|Chloe|Chloe3456|chloe@gmail.com
+Customer|Daniel|Daniel4567|daniel@gmail.com
+Customer|Emma|Emma5678|emma@yahoo.com
+Customer|Frank|Frank6789|frank@hotmail.com
+Customer|Grace|Grace7890|grace@gmail.com
+Customer|Henry|Henry8901|henry@gmail.com
+Customer|Ivy|Ivy9012|ivy@yahoo.com
+Customer|Jack|Jack0123|jack@gmail.com
+Customer|Hello|hello123|hello@gmail.com

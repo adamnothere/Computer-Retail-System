@@ -1,0 +1,24 @@
+Brian,1b920d45,2025-03-07,SSD Drive,2,300.00,Credit Card,SHENG30,30
+Jack,69f8f23b,2025-03-09,Projector,2,800.00,Touch 'n Go eWallet,None,0
+Chloe,1b6b5b94,2025-04-06,Desk Lamp,1,45.00,Credit Card,JIMAT10,0
+Chloe,1b6b5b94,2025-04-06,Power Bank,1,70.00,Credit Card,JIMAT10,0
+Grace,82a7aacb,2025-04-01,Printer,1,250.00,Credit Card,None,0
+Emma,fab5b679,2025-03-16,Laptop,1,1800.00,Touch 'n Go eWallet,ILOVEOOP,50
+Henry,61b609ec,2025-03-18,Keyboard,1,120.00,Touch 'n Go eWallet,JIMAT20,20
+Henry,61b609ec,2025-03-18,Mouse,2,120.00,Touch 'n Go eWallet,JIMAT20,20
+Henry,61b609ec,2025-03-18,Webcam,1,90.00,Touch 'n Go eWallet,JIMAT20,20
+Alice,9822871f,2025-04-28,Router,2,160.00,Credit Card,None,0
+Daniel,4a32a076,2025-03-25,USB Cable,2,20.00,Touch 'n Go eWallet,None,0
+Daniel,4a32a076,2025-03-25,Tablet,1,600.00,Touch 'n Go eWallet,None,0
+Brian,1cde62f4,2025-04-11,Speaker,10,2000.00,Touch 'n Go eWallet,SHENG30,30
+Ivy,b18a9670,2025-04-14,Stylus Pen,2,80.00,Debit Card,ILOVEOOP,50
+Ivy,b18a9670,2025-04-14,Microphone,1,120.00,Debit Card,ILOVEOOP,50
+Jack,bf79cbee,2025-04-30,Webcam,1,90.00,Touch 'n Go eWallet,None,0
+Jack,bf79cbee,2025-04-30,Headphones,2,300.00,Touch 'n Go eWallet,None,0
+Jack,bf79cbee,2025-04-30,Speaker,2,400.00,Touch 'n Go eWallet,None,0
+Jack,bf79cbee,2025-04-30,Controller,2,130.00,Touch 'n Go eWallet,None,0
+Alice,91668580,2025-04-21,Keyboard,1,120.00,Touch 'n Go eWallet,JIMAT10,0
+Alice,91668580,2025-04-21,Webcam,2,180.00,Touch 'n Go eWallet,JIMAT10,0
+Grace,ea6a776b,2025-04-27,Hard Drive,3,300.00,Touch 'n Go eWallet,None,0
+Frank,9305b4fa,2025-03-03,USB Cable,5,50.00,Debit Card,SHENG30,30
+Frank,9305b4fa,2025-03-03,Speaker,2,400.00,Debit Card,SHENG30,30
